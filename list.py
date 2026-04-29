@@ -7,6 +7,8 @@ print(sum(range(1,10,2)))
 
 print(max(range(1,10,2)))
 
+print(min(range(1,10,2)))
+
 print(sum(range(1,101)))
 
 a=sum(range(1,10,2))/len(range(1,10,2))
